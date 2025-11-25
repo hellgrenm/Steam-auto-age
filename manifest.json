@@ -20,7 +20,12 @@
 
   "content_scripts": [
     {
-      "matches": ["*://store.steampowered.com/agecheck/app/*"],
+      "matches": [
+      "*://store.steampowered.com/agecheck/app/*",
+      "*://store.steampowered.com/agecheck/bundle/*",
+      "*://store.steampowered.com/agecheck/sub/*"
+    ],
+      
       "js": ["script.js"],
       "run_at": "document_end"
     }
